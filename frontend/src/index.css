@@ -1,0 +1,91 @@
+:root {
+  --ry-primary: #0b4f6c;
+  --ry-primary-dark: #07354a;
+  --ry-accent: #f59e0b;
+  --ry-bg: #f4f7f9;
+  --ry-surface: #ffffff;
+  --ry-text: #1e293b;
+  --ry-muted: #64748b;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--ry-bg);
+  color: var(--ry-text);
+  min-height: 100vh;
+}
+
+.ry-navbar {
+  background: linear-gradient(90deg, var(--ry-primary-dark), var(--ry-primary));
+}
+
+.ry-hero {
+  background: linear-gradient(135deg, var(--ry-primary-dark) 0%, var(--ry-primary) 65%, #127499 100%);
+  color: #ffffff;
+  border-radius: 1rem;
+  padding: 2.5rem 2rem;
+}
+
+.ry-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 0.85rem;
+  background-color: var(--ry-surface);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ry-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(11, 79, 108, 0.08);
+}
+
+.ry-timeline {
+  border-left: 3px solid var(--ry-primary);
+  margin-left: 0.75rem;
+  padding-left: 1.5rem;
+}
+
+.ry-timeline-item {
+  position: relative;
+  padding-bottom: 1.5rem;
+}
+
+.ry-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -2.02rem;
+  top: 0.25rem;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 50%;
+  background: var(--ry-accent);
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 2px var(--ry-primary);
+}
+
+.btn-ry {
+  background-color: var(--ry-primary);
+  color: #ffffff;
+  border: none;
+}
+
+.btn-ry:hover {
+  background-color: var(--ry-primary-dark);
+  color: #ffffff;
+}
+
+.btn-ry-accent {
+  background-color: var(--ry-accent);
+  color: #1e293b;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-ry-accent:hover {
+  background-color: #d97706;
+  color: #1e293b;
+}
+
+footer.ry-footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+}
