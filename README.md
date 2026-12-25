@@ -2,8 +2,8 @@
 
 **Ders:** Web Programlama (2026–2027 Güz Dönemi)  
 **Grup:** Grup 3  
-**Üyeler:** Cihan Arslan, Muhammet Öztürk, Emrullah Satıcı, Mert Ensar Adıcan  
-**Teslim Dosya Adı Önerisi:** `Grup03_RotaYol.mp4` (maks. 10 dk)
+**Üyeler:** Muhammet Öztürk , Cihan Arslan, Emrullah Satıcı, Mert Ensar Adıcan  
+**Teslim Dosya Adı Önerisi:** `Grup03_RotaYol.mp4` 
 
 ---
 
@@ -71,7 +71,7 @@ npm run dev
 
 ---
 
-## 5. 10 Dakikalık Video Sunum Dağılım Önerisi
+## 5. 10 Dakikalık Video Sunum Dağılımı
 | Süre | Üye | Anlatılacak Bölüm |
 | --- | --- | --- |
 | 00:00 – 02:30 | Muhammet Öztürk| Proje tanıtımı, Docker ile kurulum ve çalıştırma, genel mimari |
