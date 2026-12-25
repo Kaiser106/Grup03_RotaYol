@@ -74,7 +74,7 @@ npm run dev
 ## 5. 10 Dakikalık Video Sunum Dağılım Önerisi
 | Süre | Üye | Anlatılacak Bölüm |
 | --- | --- | --- |
-| 00:00 – 02:30 | Cihan Arslan | Proje tanıtımı, Docker ile kurulum ve çalıştırma, genel mimari |
-| 02:30 – 05:00 | Muhammet Öztürk | Frontend (React + Bootstrap), responsive görünüm, sefer arama/filtreleme ve durak çizelgesi |
+| 00:00 – 02:30 | Muhammet Öztürk| Proje tanıtımı, Docker ile kurulum ve çalıştırma, genel mimari |
+| 02:30 – 05:00 | Cihan Arslan| Frontend (React + Bootstrap), responsive görünüm, sefer arama/filtreleme ve durak çizelgesi |
 | 05:00 – 07:30 | Emrullah Satıcı | ASP.NET Core Web API, CRUD işlemleri (Yönetim Paneli), bilet hesaplayıcı ve Swagger |
 | 07:30 – 10:00 | Mert Ensar Adıcan | JWT kimlik doğrulama, rol bazlı güvenlik, middleware/loglama ve `IMemoryCache` gösterimi |
